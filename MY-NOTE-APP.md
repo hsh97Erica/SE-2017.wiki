@@ -27,6 +27,7 @@ Welcome to the SE-2017 wiki!
 * 현재는 검색어와 완전 일치하는 스트링이 포함될 때 만 제대로 필터링이 된다, 따라서 나중에 정규식으로 걸러내고 한글 초성으로 검색하는 기능도 추가예정
 8. 대문창 동적인 배경화면 추가(with WebGL)
 * webgl로 구현한 예제를 배경으로 사용했는데 이 예제가 polymer가 잘 지원안해주는 window객체를 중요한 부분에 사용한 소스이였기 때문에 polymer object로 변환에 실패하고 어쩔 수 없이 iframe태그로 가져와 배경화면을 동적으로 보여지게함
+![sample](https://github.com/hsh97Erica/SE-2017/blob/master/Project%233/converted_file_368e8e30.gif?raw=true)
 9. 현재시간
 * 현재시간을 라이브러리를 이용해 가져옴
 * 가능하다면 ntp서버와 node.js를 이용해 udp통신으로 시간을 가져와 뿌려주는 실시간 시간 뷰를 구현예정
