@@ -2,7 +2,8 @@ Welcome to the SE-2017 wiki!
 
 먼저 말해두지만 주인=hsh97Erica=imscs21 이다
 다만 업로드할때 git config에서 업로드 계정관련 설정을 일일히 하지않아 공헌자가 2명이 되어버렸다
-사실 개발자 1인이 전부 업로드한것이다
+사실 개발자 1인이 전부 업로드한것이다 
+
 With Local MySQL Server
 
 1. 새로운 노트 쓰기 및 저장
