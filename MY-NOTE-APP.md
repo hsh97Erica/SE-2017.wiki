@@ -95,3 +95,8 @@ Welcome to the SE-2017 wiki!
 * 로그보면 모듈은 제대로 기능하고 있는데 화면에 모듈 렌더링만 제대로 되지않는다
 35. 필터링가능하고 목록을 카테고리별로 구별할수있는 리스트뷰를 라이브러리를 조합해 제작
 * 사진을 보면 알 수  있다
+![lv1](https://raw.githubusercontent.com/hsh97Erica/SE-2017/master/Project%233/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202017-05-01%20%EC%98%A4%ED%9B%84%2011.28.45.png)
+![lv2](https://github.com/hsh97Erica/SE-2017/blob/master/Project%233/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202017-05-01%20%EC%98%A4%ED%9B%84%2011.28.55.png)
+
+36. 메모목록에서 저장소별로 메모를 구분 지을 수 있도록 카테고리 구분자를 카테고리명에 따라 쓸 수 있도록 라이브러리를 조합해 또다른 임시 라이브러리를 제작함
+*사진참조
